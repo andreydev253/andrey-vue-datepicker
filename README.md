@@ -1,4 +1,4 @@
-# Vue 3 + TypeScript DatePicker Demo
+# andrey-vue-datepicker
 
 A minimal Vue 3 + Vite + TypeScript application showcasing a lightweight, localized date picker component (`DatePicker.vue`) with English and Russian month/day labels. The app demonstrates reactive date selection, month navigation, and a simple locale switcher. It is suitable as a starter for building richer calendar or scheduling features.
 
@@ -181,5 +181,3 @@ No license specified yet. Choose an OSI-approved license (e.g. MIT) and add a `L
 **How to react to selection?** Listen to the `select` event and update your state.
 
 ---
-
-Feel free to rename the project in `package.json` from `untitled` to something more descriptive (e.g. `vue-localized-datepicker`).
